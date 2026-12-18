@@ -2,6 +2,13 @@
 
 **An AI Business Brain that follows your rules.**
 
+Small businesses want AI automation but cannot risk an AI promising a $500
+refund when policy caps it at $200. BizOS is a working reference for the
+pattern the ecosystem needs: **the model proposes, the code disposes.** Every
+limit lives once, in a human-readable rules file; both the agent's context and
+the code-level gate compile from it. A non-technical owner can run it, and any
+OSS project can copy the pattern for safe AI automation.
+
 **Built live at the Claude Impact Lab hackathon · thinkspace Seattle · Oct 25, 2026**
 
 **Try it now, no install:** [hosted demo](https://enginkantar.github.io/bizos/web/demo.html)
